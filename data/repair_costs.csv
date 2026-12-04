@@ -1,0 +1,24 @@
+part,motor_brand,battery_wh,part_cost_eur,labour_hours,notes
+battery_replacement,Kiro,500,420,0.5,500 Wh pack
+battery_replacement,Kiro,625,520,0.5,625 Wh pack
+battery_replacement,Kiro,1000,780,0.5,Dual pack
+battery_replacement,Volta,625,540,0.5,625 Wh pack
+battery_replacement,Volta,750,640,0.5,750 Wh pack
+battery_replacement,Brannt,625,540,0.5,625 Wh pack
+battery_replacement,Brannt,750,640,0.5,750 Wh pack
+battery_replacement,Hubdrive,400,290,0.5,400 Wh pack
+motor_replacement,Kiro,,610,2.0,
+motor_replacement,Volta,,780,2.5,
+motor_replacement,Brannt,,840,2.5,
+motor_replacement,Hubdrive,,360,1.5,
+display_replacement,Kiro,,95,0.5,
+display_replacement,Volta,,120,0.5,
+controller_replacement,Brannt,,230,1.5,"Speed pedelec controller, workshop must be speed_pedelec certified"
+hydraulic_brake_set,any,,120,1.0,Per axle
+tyre_and_tube,any,,38,0.5,Wear item
+brake_pads,any,,22,0.5,Wear item
+firmware_update,any,,0,0.25,Free for known issue E21
+frame_replacement_alu,any,,890,3.0,Frame warranty applies up to 60 months
+frame_replacement_cargo,any,,1450,4.0,Cargo frame
+crank_set,any,,85,1.0,
+charger_oem,any,,79,0,Original charger

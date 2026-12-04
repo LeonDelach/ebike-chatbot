@@ -1,0 +1,752 @@
+[
+ {
+  "sku": "EB-URB-00",
+  "country": "BE",
+  "stock_live": 3,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-00",
+  "country": "NL",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-00",
+  "country": "LU",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-00",
+  "country": "FR",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-00",
+  "country": "DE",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-01",
+  "country": "BE",
+  "stock_live": 4,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-01",
+  "country": "NL",
+  "stock_live": 4,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-01",
+  "country": "LU",
+  "stock_live": 1,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-01",
+  "country": "FR",
+  "stock_live": 6,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-01",
+  "country": "DE",
+  "stock_live": 3,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-02",
+  "country": "BE",
+  "stock_live": 8,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-02",
+  "country": "NL",
+  "stock_live": 6,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-02",
+  "country": "LU",
+  "stock_live": 3,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-02",
+  "country": "FR",
+  "stock_live": 2,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-02",
+  "country": "DE",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-ST",
+  "country": "BE",
+  "stock_live": 4,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-ST",
+  "country": "NL",
+  "stock_live": 6,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-ST",
+  "country": "LU",
+  "stock_live": 4,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-ST",
+  "country": "FR",
+  "stock_live": 3,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-ST",
+  "country": "DE",
+  "stock_live": 6,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-BL",
+  "country": "BE",
+  "stock_live": 2,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-BL",
+  "country": "NL",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-BL",
+  "country": "LU",
+  "stock_live": 2,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-BL",
+  "country": "FR",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-BL",
+  "country": "DE",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-PR",
+  "country": "BE",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-PR",
+  "country": "NL",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-PR",
+  "country": "LU",
+  "stock_live": 6,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-PR",
+  "country": "FR",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-PR",
+  "country": "DE",
+  "stock_live": 6,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-S",
+  "country": "BE",
+  "stock_live": 2,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-S",
+  "country": "NL",
+  "stock_live": 1,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-S",
+  "country": "LU",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-S",
+  "country": "FR",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-S",
+  "country": "DE",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-03",
+  "country": "BE",
+  "stock_live": 1,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-03",
+  "country": "NL",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-03",
+  "country": "LU",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-03",
+  "country": "FR",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-03",
+  "country": "DE",
+  "stock_live": 3,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-05",
+  "country": "BE",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-05",
+  "country": "NL",
+  "stock_live": 8,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-05",
+  "country": "LU",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-05",
+  "country": "FR",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-05",
+  "country": "DE",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-DU",
+  "country": "BE",
+  "stock_live": 8,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-DU",
+  "country": "NL",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-DU",
+  "country": "LU",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-DU",
+  "country": "FR",
+  "stock_live": 2,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-DU",
+  "country": "DE",
+  "stock_live": 4,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-S",
+  "country": "BE",
+  "stock_live": 2,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-S",
+  "country": "NL",
+  "stock_live": 4,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-S",
+  "country": "LU",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-S",
+  "country": "FR",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-S",
+  "country": "DE",
+  "stock_live": 2,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-05",
+  "country": "BE",
+  "stock_live": 1,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-05",
+  "country": "NL",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-05",
+  "country": "LU",
+  "stock_live": 2,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-05",
+  "country": "FR",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-05",
+  "country": "DE",
+  "stock_live": 4,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-07",
+  "country": "BE",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-07",
+  "country": "NL",
+  "stock_live": 1,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-07",
+  "country": "LU",
+  "stock_live": 2,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-07",
+  "country": "FR",
+  "stock_live": 1,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-07",
+  "country": "DE",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-F9",
+  "country": "BE",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-F9",
+  "country": "NL",
+  "stock_live": 8,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-F9",
+  "country": "LU",
+  "stock_live": 8,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-F9",
+  "country": "FR",
+  "stock_live": 8,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-F9",
+  "country": "DE",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-F11",
+  "country": "BE",
+  "stock_live": 8,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-F11",
+  "country": "NL",
+  "stock_live": 3,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-F11",
+  "country": "LU",
+  "stock_live": 3,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-F11",
+  "country": "FR",
+  "stock_live": 2,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-F11",
+  "country": "DE",
+  "stock_live": 3,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-01",
+  "country": "BE",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-01",
+  "country": "NL",
+  "stock_live": 8,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-01",
+  "country": "LU",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-01",
+  "country": "FR",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-01",
+  "country": "DE",
+  "stock_live": 1,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-FA",
+  "country": "BE",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-FA",
+  "country": "NL",
+  "stock_live": 6,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-FA",
+  "country": "LU",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-FA",
+  "country": "FR",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-FA",
+  "country": "DE",
+  "stock_live": 8,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-LG",
+  "country": "BE",
+  "stock_live": 8,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-LG",
+  "country": "NL",
+  "stock_live": 6,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-LG",
+  "country": "LU",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-LG",
+  "country": "FR",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-LG",
+  "country": "DE",
+  "stock_live": 6,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-FLD-20",
+  "country": "BE",
+  "stock_live": 3,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-FLD-20",
+  "country": "NL",
+  "stock_live": 4,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-FLD-20",
+  "country": "LU",
+  "stock_live": 6,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-FLD-20",
+  "country": "FR",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-FLD-20",
+  "country": "DE",
+  "stock_live": 8,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-FLD-2P",
+  "country": "BE",
+  "stock_live": 1,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-FLD-2P",
+  "country": "NL",
+  "stock_live": 2,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-FLD-2P",
+  "country": "LU",
+  "stock_live": 6,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-FLD-2P",
+  "country": "FR",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-FLD-2P",
+  "country": "DE",
+  "stock_live": 4,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-STR-G",
+  "country": "BE",
+  "stock_live": 4,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-STR-G",
+  "country": "NL",
+  "stock_live": 3,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-STR-G",
+  "country": "LU",
+  "stock_live": 8,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-STR-G",
+  "country": "FR",
+  "stock_live": 2,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-STR-G",
+  "country": "DE",
+  "stock_live": 6,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-STR-C",
+  "country": "BE",
+  "stock_live": 6,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-STR-C",
+  "country": "NL",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-STR-C",
+  "country": "LU",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-STR-C",
+  "country": "FR",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-STR-C",
+  "country": "DE",
+  "stock_live": 1,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-AUR-X1",
+  "country": "BE",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-AUR-X1",
+  "country": "NL",
+  "stock_live": 2,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-AUR-X1",
+  "country": "LU",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-AUR-X1",
+  "country": "FR",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-AUR-X1",
+  "country": "DE",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-TRL-KD",
+  "country": "BE",
+  "stock_live": 4,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-TRL-KD",
+  "country": "NL",
+  "stock_live": 8,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-TRL-KD",
+  "country": "LU",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-TRL-KD",
+  "country": "FR",
+  "stock_live": 2,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-TRL-KD",
+  "country": "DE",
+  "stock_live": 8,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-CK",
+  "country": "BE",
+  "stock_live": 4,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-CK",
+  "country": "NL",
+  "stock_live": 1,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-CK",
+  "country": "LU",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-CK",
+  "country": "FR",
+  "stock_live": 4,
+  "checked_at": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-CK",
+  "country": "DE",
+  "stock_live": 0,
+  "checked_at": "2026-10-14"
+ }
+]

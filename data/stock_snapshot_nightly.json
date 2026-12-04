@@ -1,0 +1,1002 @@
+[
+ {
+  "sku": "EB-URB-00",
+  "country": "BE",
+  "stock": 3,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-06-02"
+ },
+ {
+  "sku": "EB-URB-00",
+  "country": "NL",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-00",
+  "country": "LU",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-00",
+  "country": "FR",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-00",
+  "country": "DE",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-01",
+  "country": "BE",
+  "stock": 4,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-01",
+  "country": "NL",
+  "stock": 4,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-01",
+  "country": "LU",
+  "stock": 1,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-01",
+  "country": "FR",
+  "stock": 6,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-01",
+  "country": "DE",
+  "stock": 3,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-02",
+  "country": "BE",
+  "stock": 8,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-02",
+  "country": "NL",
+  "stock": 6,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-02",
+  "country": "LU",
+  "stock": 3,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-02",
+  "country": "FR",
+  "stock": 2,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-02",
+  "country": "DE",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 42,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-ST",
+  "country": "BE",
+  "stock": 4,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-ST",
+  "country": "NL",
+  "stock": 6,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-ST",
+  "country": "LU",
+  "stock": 4,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-ST",
+  "country": "FR",
+  "stock": 3,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-ST",
+  "country": "DE",
+  "stock": 6,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-BL",
+  "country": "BE",
+  "stock": 2,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-BL",
+  "country": "NL",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 35,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-BL",
+  "country": "LU",
+  "stock": 2,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-BL",
+  "country": "FR",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 42,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-BL",
+  "country": "DE",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 21,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-PR",
+  "country": "BE",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 35,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-PR",
+  "country": "NL",
+  "stock": 2,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-PR",
+  "country": "LU",
+  "stock": 6,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-PR",
+  "country": "FR",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 42,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-PR",
+  "country": "DE",
+  "stock": 6,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-S",
+  "country": "BE",
+  "stock": 2,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-S",
+  "country": "NL",
+  "stock": 1,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-S",
+  "country": "LU",
+  "stock": 0,
+  "ships_to_country": false,
+  "lead_time_days": 35,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-S",
+  "country": "FR",
+  "stock": 0,
+  "ships_to_country": false,
+  "lead_time_days": 35,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-MET-S",
+  "country": "DE",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 35,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-03",
+  "country": "BE",
+  "stock": 1,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-03",
+  "country": "NL",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 28,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-03",
+  "country": "LU",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 35,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-03",
+  "country": "FR",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 21,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-03",
+  "country": "DE",
+  "stock": 3,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-05",
+  "country": "BE",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 35,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-05",
+  "country": "NL",
+  "stock": 8,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-05",
+  "country": "LU",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 35,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-05",
+  "country": "FR",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 35,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-05",
+  "country": "DE",
+  "stock": 2,
+  "ships_to_country": true,
+  "lead_time_days": 21,
+  "stock_as_of": "2026-07-30"
+ },
+ {
+  "sku": "EB-VOY-DU",
+  "country": "BE",
+  "stock": 8,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-DU",
+  "country": "NL",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 28,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-DU",
+  "country": "LU",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 28,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-DU",
+  "country": "FR",
+  "stock": 2,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-DU",
+  "country": "DE",
+  "stock": 4,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-S",
+  "country": "BE",
+  "stock": 2,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-S",
+  "country": "NL",
+  "stock": 4,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-S",
+  "country": "LU",
+  "stock": 0,
+  "ships_to_country": false,
+  "lead_time_days": 35,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-S",
+  "country": "FR",
+  "stock": 0,
+  "ships_to_country": false,
+  "lead_time_days": 21,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-VOY-S",
+  "country": "DE",
+  "stock": 2,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-05",
+  "country": "BE",
+  "stock": 1,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-05",
+  "country": "NL",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 28,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-05",
+  "country": "LU",
+  "stock": 2,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-05-11"
+ },
+ {
+  "sku": "EB-RDG-05",
+  "country": "FR",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 28,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-05",
+  "country": "DE",
+  "stock": 4,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-07",
+  "country": "BE",
+  "stock": 4,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-07",
+  "country": "NL",
+  "stock": 1,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-07",
+  "country": "LU",
+  "stock": 2,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-07",
+  "country": "FR",
+  "stock": 1,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-07",
+  "country": "DE",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 21,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-F9",
+  "country": "BE",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 35,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-F9",
+  "country": "NL",
+  "stock": 8,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-F9",
+  "country": "LU",
+  "stock": 8,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-F9",
+  "country": "FR",
+  "stock": 8,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-F9",
+  "country": "DE",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 42,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-F11",
+  "country": "BE",
+  "stock": 8,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-F11",
+  "country": "NL",
+  "stock": 3,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-F11",
+  "country": "LU",
+  "stock": 3,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-F11",
+  "country": "FR",
+  "stock": 2,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-RDG-F11",
+  "country": "DE",
+  "stock": 3,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-01",
+  "country": "BE",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 42,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-01",
+  "country": "NL",
+  "stock": 8,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-01",
+  "country": "LU",
+  "stock": 0,
+  "ships_to_country": false,
+  "lead_time_days": 35,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-01",
+  "country": "FR",
+  "stock": 0,
+  "ships_to_country": false,
+  "lead_time_days": 35,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-01",
+  "country": "DE",
+  "stock": 1,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-FA",
+  "country": "BE",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 45,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-FA",
+  "country": "NL",
+  "stock": 6,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-FA",
+  "country": "LU",
+  "stock": 0,
+  "ships_to_country": false,
+  "lead_time_days": 42,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-FA",
+  "country": "FR",
+  "stock": 0,
+  "ships_to_country": false,
+  "lead_time_days": 35,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-FA",
+  "country": "DE",
+  "stock": 8,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-LG",
+  "country": "BE",
+  "stock": 8,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-LG",
+  "country": "NL",
+  "stock": 6,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-LG",
+  "country": "LU",
+  "stock": 0,
+  "ships_to_country": false,
+  "lead_time_days": 28,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-LG",
+  "country": "FR",
+  "stock": 0,
+  "ships_to_country": false,
+  "lead_time_days": 42,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-HAU-LG",
+  "country": "DE",
+  "stock": 6,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-FLD-20",
+  "country": "BE",
+  "stock": 3,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-FLD-20",
+  "country": "NL",
+  "stock": 4,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-FLD-20",
+  "country": "LU",
+  "stock": 6,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-FLD-20",
+  "country": "FR",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 28,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-FLD-20",
+  "country": "DE",
+  "stock": 8,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-FLD-2P",
+  "country": "BE",
+  "stock": 1,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-FLD-2P",
+  "country": "NL",
+  "stock": 2,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-09-01"
+ },
+ {
+  "sku": "EB-FLD-2P",
+  "country": "LU",
+  "stock": 6,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-FLD-2P",
+  "country": "FR",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 28,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-FLD-2P",
+  "country": "DE",
+  "stock": 4,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-STR-G",
+  "country": "BE",
+  "stock": 4,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-STR-G",
+  "country": "NL",
+  "stock": 3,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-STR-G",
+  "country": "LU",
+  "stock": 8,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-STR-G",
+  "country": "FR",
+  "stock": 2,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-08-02"
+ },
+ {
+  "sku": "EB-STR-G",
+  "country": "DE",
+  "stock": 6,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-STR-C",
+  "country": "BE",
+  "stock": 6,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-STR-C",
+  "country": "NL",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 35,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-STR-C",
+  "country": "LU",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 42,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-STR-C",
+  "country": "FR",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 21,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-STR-C",
+  "country": "DE",
+  "stock": 1,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-AUR-X1",
+  "country": "BE",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-AUR-X1",
+  "country": "NL",
+  "stock": 2,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-08-19"
+ },
+ {
+  "sku": "EB-AUR-X1",
+  "country": "LU",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-AUR-X1",
+  "country": "FR",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-AUR-X1",
+  "country": "DE",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-TRL-KD",
+  "country": "BE",
+  "stock": 4,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-TRL-KD",
+  "country": "NL",
+  "stock": 8,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-TRL-KD",
+  "country": "LU",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 35,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-TRL-KD",
+  "country": "FR",
+  "stock": 2,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-TRL-KD",
+  "country": "DE",
+  "stock": 8,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-CK",
+  "country": "BE",
+  "stock": 4,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-CK",
+  "country": "NL",
+  "stock": 1,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-CK",
+  "country": "LU",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 28,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-CK",
+  "country": "FR",
+  "stock": 4,
+  "ships_to_country": true,
+  "lead_time_days": 5,
+  "stock_as_of": "2026-10-14"
+ },
+ {
+  "sku": "EB-URB-CK",
+  "country": "DE",
+  "stock": 0,
+  "ships_to_country": true,
+  "lead_time_days": 21,
+  "stock_as_of": "2026-10-14"
+ }
+]
