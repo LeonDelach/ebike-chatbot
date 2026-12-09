@@ -1,0 +1,9 @@
+# Secrets: never commit the OpenRouter key
+or-key.txt
+.env
+# Experiment notebooks that contain a hard-coded key
+test-or.ipynb
+test2.ipynb
+
+__pycache__/
+.ipynb_checkpoints/
