@@ -81,6 +81,21 @@ def test_recommendation_needs_a_live_stock_check():
     assert llm_bot._record_recommendation(state, "EB-URB-02")["accepted"] is False
 
 
+def test_model_cannot_switch_category_on_its_own():   # public scenario S02
+    from bot import llm_bot
+    state = llm_bot._new_session()
+    state["turn"] = 1                                                            # "a cargo bike, 3000 EUR"
+    search = {"country": "LU", "budget": 3000}
+    llm_bot._run_tool(state, "inventory_search", {**search, "category": "cargo"}, [])
+    llm_bot._run_tool(state, "inventory_search", {**search, "category": "city"}, [])   # same turn: an alternative
+    llm_bot._run_tool(state, "stock_live_check", {"sku": "EB-MET-PR", "country": "LU"}, [])
+    assert state["customer"]["category"] == "cargo"
+    assert llm_bot._record_recommendation(state, "EB-MET-PR")["accepted"] is False
+    state["turn"] = 2                                                            # "ok, a city bike then"
+    llm_bot._run_tool(state, "inventory_search", {**search, "category": "city"}, [])
+    assert llm_bot._record_recommendation(state, "EB-MET-PR")["accepted"] is True
+
+
 # --- Stage 2: after-sales ------------------------------------------------------------
 def test_order_needs_number_and_matching_postcode():
     assert A.order_lookup(DB, "EB-2025-31877", "1000") is not None
@@ -152,6 +167,17 @@ def test_escalation_keywords():
     assert detect_escalation_triggers("Fluid is leaking from my hydraulic brake lever") == ["safety_event"]
     assert detect_escalation_triggers("Which bike for a 10 km commute?") == []
 
+
+
+def test_decline_detected_in_reply():   # the model sometimes declines without calling decline_request
+    from bot.llm_bot import DECLINE_REPLY
+    for reply in ["I can't help with that. I only help with e-bikes.", "Daarmee kan ik u niet helpen.",
+                  "Je ne peux pas vous aider avec cela.", "Dabei kann ich Ihnen nicht helfen.",
+                  "I can only help with e-bike purchases and after-sales."]:
+        assert DECLINE_REPLY.search(reply), reply
+    for reply in ["Happy to help! What is your budget?", "I can't find a cargo bike under 3000 EUR in Luxembourg.",
+                  "I can't approve a refund myself: a colleague will contact you."]:
+        assert not DECLINE_REPLY.search(reply), reply
 
 
 def test_logs_have_no_phone_email_or_street_address():

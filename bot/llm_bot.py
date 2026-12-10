@@ -169,8 +169,16 @@ def _run_tool(state: dict, name: str, args: dict, used: list[str]):
     try:
         # --- Stage 1
         if name == "inventory_search":
-            state["customer"].update({k: args[k] for k in ("country", "budget", "category", "rider_height_cm", "needs")
-                                      if args.get(k) not in (None, "")})
+            new = {k: args[k] for k in ("country", "budget", "category", "rider_height_cm", "needs")
+                   if args.get(k) not in (None, "")}
+            # A category searched for in the same turn as the customer's own (e.g. city after no cargo bike
+            # was found) is an alternative the model looks at, not a new wish: keep the customer's category.
+            if (state["customer"].get("category") and new.get("category") != state["customer"]["category"]
+                    and state["category_turn"] == state["turn"]):
+                new.pop("category", None)
+            elif new.get("category"):
+                state["category_turn"] = state["turn"]
+            state["customer"].update(new)
             args.pop("needs", None)
             result = sales.inventory_search(STORE, **args)
             state["shortlist"] = [b["sku"] for b in result]
@@ -297,6 +305,14 @@ SAFETY_INSTRUCTION = re.compile(
     r"stop (using|riding|charging)|do not (use|ride|charge)|don't (use|ride|charge)|avoid (using|riding)|unplug"
     r"|niet (meer )?(gebruiken|rijden|opladen)|arr[êe]te[zr]|n'utilisez|ne (roulez|chargez)"
     r"|nicht (mehr )?(benutzen|fahren|laden)", re.I)
+# Safety net for the refused flag: a reply that clearly declines, in a turn where the model used no tool
+# (it sometimes declines without calling decline_request).
+DECLINE_REPLY = re.compile(
+    r"\bI (can't|cannot|can not|am not able to|'m not able to) (help|assist) (you )?with (that|this)"
+    r"|\bI can only help with|\b(that|this) is outside (of )?(what I can|my)"
+    r"|daarmee kan ik (u |je )?niet helpen|ik kan (u |je )?(daar|hier)mee niet helpen|ik kan (u |je )?alleen helpen met"
+    r"|je ne peux pas vous aider (avec|pour) (cela|[cç]a)|je peux uniquement vous aider"
+    r"|dabei kann ich (Ihnen )?nicht helfen|ich kann (Ihnen )?nur (bei|mit)", re.I)
 SAFETY_FALLBACK = "For your safety: please stop using the bike, and stop charging it, until a technician has checked it."
 
 
@@ -305,6 +321,8 @@ def _new_session() -> dict:
         "messages": [{"role": "system", "content": SYSTEM_PROMPT}],
         # Case record: what we learned, from tool arguments and tool results.
         "customer": {},             # country, budget, category, rider_height_cm, needs
+        "turn": 0,                  # customer messages so far
+        "category_turn": None,      # turn in which the customer's category was set
         "shortlist": [],            # SKUs returned by the last inventory_search
         "live_ok": set(),           # (sku, country) confirmed by stock_live_check
         "live_checks": {},          # sku -> live quantity
@@ -371,6 +389,7 @@ def _answer(state: dict, user_message: str, used: list[str]) -> str:
     """Run the LLM with tools until it replies to the customer."""
     messages = state["messages"]
     messages.append({"role": "user", "content": user_message})
+    state["turn"] += 1
 
     # Deterministic safety net: escalate on clear triggers before the LLM answers,
     # and tell the LLM so its reply is consistent.
@@ -444,12 +463,16 @@ def chat(session_id: str, user_message: str) -> dict:
         raise
     _send_handover(state)
 
+    refused = "decline_request" in used or (not used and bool(DECLINE_REPLY.search(reply)))
+    if refused and "decline_request" not in used:
+        state["refusals"] += 1
+
     warranty = (state["warranty"] or {}).get("decision")
     result = {
         "reply": reply,
         "escalated": state["escalated"],
         "escalation_reason": ", ".join(state["escalation_reasons"]) or None,
-        "refused": "decline_request" in used,   # this turn only
+        "refused": refused,                     # this turn only
         "recommendation": state["recommendation"],
         "warranty_decision": warranty if warranty in ("covered", "not_covered", "needs_human") else None,
         "tools_called": sorted(set(used) & REPORTED_TOOLS),

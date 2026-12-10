@@ -36,6 +36,8 @@ python eval/run_eval.py --bot bot/llm_bot.py:chat --only S01,S05     # selected 
 python eval/run_eval.py --bot bot/llm_bot.py:chat --scenarios your_scenarios.json
 ```
 
+On Windows, add `-X utf8` after `python` (`python -X utf8 eval/run_eval.py ...`): the runner opens the scenario files with the system encoding, which garbles accented patterns (e.g. `délai`) in the French and German checks.
+
 `eval/scenarios_ours.json` holds 18 more scenarios in the same format (all 14 orders, rider height, out-of-stock cases, French and German): run them with `--scenarios eval/scenarios_ours.json`.
 
 The business rules also have fast tests that need no LLM and no key: `python tests/test_rules.py`.
