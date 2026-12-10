@@ -17,7 +17,7 @@ try:
 except Exception:
     pass  # no secrets file locally: llm_bot falls back to or-key.txt
 
-import llm_bot  # noqa: E402
+from bot import llm_bot  # noqa: E402
 
 st.set_page_config(page_title="E-bike assistant")
 st.title("E-bike assistant")

@@ -29,7 +29,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":false,
     "image":"images\/EB-URB-00.svg"
   },
   {
@@ -63,7 +62,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":true,
     "image":"images\/EB-URB-01.svg"
   },
   {
@@ -96,7 +94,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":true,
     "image":"images\/EB-URB-02.svg"
   },
   {
@@ -129,7 +126,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":true,
     "image":"images\/EB-URB-ST.svg"
   },
   {
@@ -162,7 +158,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":true,
     "image":"images\/EB-MET-BL.svg"
   },
   {
@@ -196,7 +191,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":true,
     "image":"images\/EB-MET-PR.svg"
   },
   {
@@ -230,7 +224,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":true,
     "image":"images\/EB-MET-S.svg"
   },
   {
@@ -263,7 +256,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":true,
     "image":"images\/EB-VOY-03.svg"
   },
   {
@@ -296,7 +288,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":true,
     "image":"images\/EB-VOY-05.svg"
   },
   {
@@ -329,7 +320,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":true,
     "image":"images\/EB-VOY-DU.svg"
   },
   {
@@ -363,7 +353,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":true,
     "image":"images\/EB-VOY-S.svg"
   },
   {
@@ -396,7 +385,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":true,
     "image":"images\/EB-RDG-05.svg"
   },
   {
@@ -429,7 +417,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":true,
     "image":"images\/EB-RDG-07.svg"
   },
   {
@@ -462,7 +449,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":true,
     "image":"images\/EB-RDG-F9.svg"
   },
   {
@@ -496,7 +482,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":true,
     "image":"images\/EB-RDG-F11.svg"
   },
   {
@@ -529,7 +514,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":true,
     "image":"images\/EB-HAU-01.svg"
   },
   {
@@ -563,7 +547,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":true,
     "image":"images\/EB-HAU-FA.svg"
   },
   {
@@ -597,7 +580,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":true,
     "image":"images\/EB-HAU-LG.svg"
   },
   {
@@ -630,7 +612,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":true,
     "image":"images\/EB-FLD-20.svg"
   },
   {
@@ -664,7 +645,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":true,
     "image":"images\/EB-FLD-2P.svg"
   },
   {
@@ -698,7 +678,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":true,
     "image":"images\/EB-STR-G.svg"
   },
   {
@@ -733,7 +712,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":true,
     "image":"images\/EB-STR-C.svg"
   },
   {
@@ -766,7 +744,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":false,
     "image":"images\/EB-AUR-X1.svg"
   },
   {
@@ -799,7 +776,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":true,
     "image":"images\/EB-TRL-KD.svg"
   },
   {
@@ -832,7 +808,6 @@
     "warranty_battery_months":24,
     "warranty_battery_min_capacity_pct":70,
     "warranty_battery_max_cycles":500,
-    "is_active":true,
     "image":"images\/EB-URB-CK.svg"
   }
 ]

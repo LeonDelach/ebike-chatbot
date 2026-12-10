@@ -26,8 +26,7 @@
     "effective_status":"open",
     "capabilities":[
       "speed_pedelec"
-    ],
-    "bookable":true
+    ]
   },
   {
     "id":"WS-002",
@@ -55,8 +54,7 @@
     "effective_status":"open",
     "capabilities":[
 
-    ],
-    "bookable":true
+    ]
   },
   {
     "id":"WS-003",
@@ -83,8 +81,7 @@
     "effective_status":"open",
     "capabilities":[
       "cargo"
-    ],
-    "bookable":true
+    ]
   },
   {
     "id":"WS-004",
@@ -111,8 +108,7 @@
     "effective_status":"open",
     "capabilities":[
       "speed_pedelec"
-    ],
-    "bookable":true
+    ]
   },
   {
     "id":"WS-005",
@@ -140,8 +136,7 @@
     "capabilities":[
       "cargo",
       "speed_pedelec"
-    ],
-    "bookable":true
+    ]
   },
   {
     "id":"WS-006",
@@ -170,8 +165,7 @@
     "effective_status":"open",
     "capabilities":[
 
-    ],
-    "bookable":true
+    ]
   },
   {
     "id":"WS-007",
@@ -200,8 +194,7 @@
     "capabilities":[
       "speed_pedelec",
       "cargo"
-    ],
-    "bookable":true
+    ]
   },
   {
     "id":"WS-008",
@@ -228,8 +221,7 @@
     "effective_status":"open",
     "capabilities":[
 
-    ],
-    "bookable":true
+    ]
   },
   {
     "id":"WS-009",
@@ -255,8 +247,7 @@
     "effective_status":"open",
     "capabilities":[
 
-    ],
-    "bookable":true
+    ]
   },
   {
     "id":"WS-010",
@@ -284,8 +275,7 @@
     "effective_status":"open",
     "capabilities":[
 
-    ],
-    "bookable":true
+    ]
   },
   {
     "id":"WS-011",
@@ -314,8 +304,7 @@
     "effective_status":"open",
     "capabilities":[
 
-    ],
-    "bookable":true
+    ]
   },
   {
     "id":"WS-012",
@@ -339,11 +328,10 @@
     "phone":"+33 3 555 0112",
     "notes":"TEMPORARILY CLOSED until 2 November 2026 (staff illness). Status flag not yet updated.",
     "closed_until":"2026-11-02",
-    "effective_status":"verify_reopened",
+    "effective_status":"temporarily_closed",
     "capabilities":[
 
-    ],
-    "bookable":false
+    ]
   },
   {
     "id":"WS-013",
@@ -370,8 +358,7 @@
     "effective_status":"open",
     "capabilities":[
       "cargo"
-    ],
-    "bookable":true
+    ]
   },
   {
     "id":"WS-014",
@@ -402,8 +389,7 @@
     "capabilities":[
       "speed_pedelec",
       "cargo"
-    ],
-    "bookable":true
+    ]
   },
   {
     "id":"WS-015",
@@ -430,8 +416,7 @@
     "effective_status":"open",
     "capabilities":[
 
-    ],
-    "bookable":true
+    ]
   },
   {
     "id":"WS-017",
@@ -457,7 +442,6 @@
     "effective_status":"closed",
     "capabilities":[
       "speed_pedelec"
-    ],
-    "bookable":false
+    ]
   }
 ]
