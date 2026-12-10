@@ -60,7 +60,7 @@ if n_sent >= MAX_MESSAGES:
     st.info("This conversation has reached its length limit. Start a new conversation to continue.")
     message = None
 elif typed := st.chat_input("Type your message", max_chars=MAX_CHARS):
-    message = typed
+    message = typed[:MAX_CHARS]   # max_chars is only enforced in the browser
 
 if message:
     quick_start.empty()

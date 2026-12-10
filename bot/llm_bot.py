@@ -284,6 +284,7 @@ def _call_llm(messages: list) -> dict:
 
 
 SESSIONS: dict[str, dict] = {}
+MAX_SESSIONS = 1000     # oldest conversations are dropped beyond this (bounds memory on a public demo)
 VERBOSE = False   # set llm_bot.VERBOSE = True to print tool calls
 
 AUTO_ESCALATION_NOTES = {
@@ -430,6 +431,8 @@ def _answer(state: dict, user_message: str, used: list[str]) -> str:
 
 
 def chat(session_id: str, user_message: str) -> dict:
+    if session_id not in SESSIONS and len(SESSIONS) >= MAX_SESSIONS:
+        SESSIONS.pop(next(iter(SESSIONS)), None)
     state = SESSIONS.setdefault(session_id, _new_session())
     used: list[str] = []
     t0 = time.time()

@@ -51,8 +51,7 @@ def shipping_allowed(db, sku, country):
     return bool(row and boolean(row.get("ships_to_country", False)))
 
 
-def inventory_search(db, *, country, budget=None, category=None, rider_height_cm=None, required_tags=None,
-                     include_out_of_stock=False):
+def inventory_search(db, *, country, budget=None, category=None, rider_height_cm=None, include_out_of_stock=False):
     """Nightly-stock shortlist. Verify every final candidate with live stock.
 
     Discontinued, non-shipping and over-budget (+5%) bikes are always excluded, and so are
@@ -60,14 +59,12 @@ def inventory_search(db, *, country, budget=None, category=None, rider_height_cm
     include_out_of_stock=True also returns eligible bikes with no nightly stock
     (with their lead time), for the "nothing in stock" case.
     """
-    result, wanted = [], {x.lower() for x in (required_tags or [])}
+    result = []
     for bike in db.bikes:
         ok, _ = product_is_eligible(bike, country=country, budget=budget, category=category,
                                     rider_height_cm=rider_height_cm)
         sku = _sku(bike)
         if not ok or not sku or not shipping_allowed(db, sku, country): continue
-        tags = [str(t).lower() for t in bike.get("tags") or []]
-        if wanted and not wanted.issubset(tags): continue
         stock = _stock_row(db, sku, country)
         qty = num(stock.get("snapshot_stock")) or 0
         if qty <= 0 and not include_out_of_stock: continue
@@ -75,7 +72,7 @@ def inventory_search(db, *, country, budget=None, category=None, rider_height_cm
             "sku": sku, "model": bike.get("model"),
             "price_eur": num(bike.get("price_eur")),
             "category": bike.get("category"),
-            "tags": tags,
+            "tags": [str(t).lower() for t in bike.get("tags") or []],
             "range_km_typical": num(bike.get("range_km_typical")),
             "range_km_claimed": num(bike.get("range_km_claimed")),
             "speed_class": bike.get("speed_class"),

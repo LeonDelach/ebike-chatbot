@@ -1,9 +1,7 @@
-# Secrets: never commit the OpenRouter key
+# Secrets: never commit keys or passwords
 or-key.txt
 .env
-# Experiment notebooks that contain a hard-coded key
-test-or.ipynb
-test2.ipynb
+.streamlit/secrets.toml
 
 __pycache__/
 .ipynb_checkpoints/
@@ -12,3 +10,5 @@ __pycache__/
 # Runtime output: conversation logs and handover tickets (may hold order numbers)
 logs/
 handover/
+# Default output of eval/run_eval.py
+eval_results.json
