@@ -13,6 +13,7 @@ TRIGGERS = {
         r"swollen|swelling|bulging|gezwollen|opgezwollen|gonfl[ée]|aufgebl[äa]ht",
         r"\bcrack(ed)?\b.*\bframe\b|\bframe\b.*\bcrack|gebarsten|scheur in|fissur|riss im rahmen|rahmen.*riss",
         r"brakes?\b.{0,40}(fail|leak|not work|don't work|doesn't work|stopped working)",
+        r"(leak|fail)\w*\b.{0,40}\bbrakes?\b|\bbrake (fluid|oil)\b|remvloeistof|liquide de frein|bremsfl[üu]ssigkeit",
         r"brake failure|remmen werken niet|freins? ne fonctionnent|bremsen? (versag|funktionier)",
     ],
     "refund_request": [

@@ -8,3 +8,7 @@ test2.ipynb
 __pycache__/
 .ipynb_checkpoints/
 .venv/
+
+# Runtime output: conversation logs and handover tickets (may hold order numbers)
+logs/
+handover/

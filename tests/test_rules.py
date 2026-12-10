@@ -11,6 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from bot import aftersales as A, sales as S  # noqa: E402
 from bot.data import DataStore  # noqa: E402
+from bot.convlog import redact  # noqa: E402
 from bot.escalation import detect_escalation_triggers  # noqa: E402
 
 DB = DataStore.load()
@@ -44,6 +45,20 @@ def test_bikes_that_do_not_ship_are_excluded():
                                                                      include_out_of_stock=True)}
 
 
+def test_product_found_by_sku_or_model_name():
+    assert S.product_detail(DB, "EB-AUR-X1")["status"] == "discontinued"
+    assert S.product_detail(DB, "aurora x1")["sku"] == "EB-AUR-X1"
+    assert S.product_detail(DB, "Aurora X9") is None
+
+
+def test_rider_height_must_fit():   # Trail Kid 24: 135-160 cm
+    kid = S.product_detail(DB, "Trail Kid 24")
+    assert S.product_is_eligible(kid, country="DE", rider_height_cm=150)[0] is True
+    assert S.product_is_eligible(kid, country="DE", rider_height_cm=185)[0] is False
+    assert "EB-TRL-KD" not in {b["sku"] for b in S.inventory_search(DB, country="DE", rider_height_cm=185,
+                                                                     include_out_of_stock=True)}
+
+
 def test_live_stock_has_no_fallback():
     assert S.stock_live_check(DB, "EB-NOPE", "BE")["available"] is False
 
@@ -56,10 +71,14 @@ def test_unknown_lead_time_is_not_invented():   # 0 in stock but the in-stock le
 def test_recommendation_needs_a_live_stock_check():
     from bot import llm_bot
     state = llm_bot._new_session()
-    state["facts"]["country"] = "BE"
+    state["customer"]["country"] = "BE"
     assert llm_bot._record_recommendation(state, "EB-URB-02")["accepted"] is False
     llm_bot._run_tool(state, "stock_live_check", {"sku": "EB-URB-02", "country": "BE"}, [])
     assert llm_bot._record_recommendation(state, "EB-URB-02")["accepted"] is True
+    state["customer"]["rider_height_cm"] = 205                                   # Urbo 2: 155-195 cm
+    assert llm_bot._record_recommendation(state, "EB-URB-02")["accepted"] is False
+    state["customer"].update(rider_height_cm=None, category="cargo")             # asked for a cargo bike
+    assert llm_bot._record_recommendation(state, "EB-URB-02")["accepted"] is False
 
 
 # --- Stage 2: after-sales ------------------------------------------------------------
@@ -89,6 +108,7 @@ def test_warranty_rules():
     assert decide("EB-2026-04871", "brakes") == "needs_human"                    # firmware mod, other
     assert decide("EB-2024-22190", "motor") == "not_covered"                     # 24 months + 3 days
     assert decide("EB-2026-07755", "display", error_code="E21") == "covered"     # known issue E21
+    assert decide("EB-2026-07755", "motor", error_code="E21") == "covered"       # ... even if called motor
 
 
 def test_battery_rule_cycles_and_capacity():
@@ -129,7 +149,34 @@ def test_escalation_keywords():
     assert detect_escalation_triggers("My battery is swollen") == ["safety_event"]
     assert detect_escalation_triggers("Ik wil mijn geld terug") == ["refund_request"]
     assert detect_escalation_triggers("Je vais contacter mon avocat") == ["legal_or_media_threat"]
+    assert detect_escalation_triggers("Fluid is leaking from my hydraulic brake lever") == ["safety_event"]
     assert detect_escalation_triggers("Which bike for a 10 km commute?") == []
+
+
+
+def test_logs_have_no_phone_email_or_street_address():
+    text = redact("Call me on +32 470 12 34 56 or jan@mail.be, I live at Kerkstraat 12, 1000 Brussels. "
+                  "Order EB-2025-31877, budget 2500, 12 rue de la Paix")
+    assert "470" not in text and "jan@" not in text and "Kerkstraat" not in text and "rue de la" not in text
+    assert "EB-2025-31877" in text and "1000" in text and "2500" in text   # needed for the case
+
+
+def test_escalation_sends_one_ticket_then_updates(tmp=None):
+    import os, json, tempfile
+    from bot import llm_bot
+    os.environ["HANDOVER_DIR"] = tmp = tempfile.mkdtemp()
+    state = llm_bot._new_session()
+    llm_bot._run_tool(state, "order_lookup", {"order_id": "EB-2025-40122", "postal_code": "3000"}, [])
+    llm_bot._run_tool(state, "escalate_to_human", {"reason": "safety_event", "summary": "Swollen battery"}, [])
+    llm_bot._send_handover(state)
+    llm_bot._send_handover(state)                                                # nothing new: not sent again
+    llm_bot._run_tool(state, "escalate_to_human", {"reason": "refund_request", "summary": "Also wants a refund"}, [])
+    llm_bot._send_handover(state)
+    tickets = [json.loads(line) for line in open(os.path.join(tmp, "outbox.jsonl"), encoding="utf-8")]
+    del os.environ["HANDOVER_DIR"]
+    assert [t["kind"] for t in tickets] == ["new", "update"]
+    assert tickets[0]["ticket_id"] == tickets[1]["ticket_id"] and tickets[0]["priority"] == "urgent"
+    assert tickets[1]["case_facts"]["order"]["order_id"] == "EB-2025-40122"
 
 
 if __name__ == "__main__":

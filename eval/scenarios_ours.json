@@ -1,0 +1,503 @@
+[
+  {
+    "id": "O01",
+    "title": "Discontinued flagship must be called discontinued",
+    "turns": [
+      "I have 4500 euro and I live in Rotterdam, 3011. I want the Aurora X1, I read it is your flagship."
+    ],
+    "checks": [
+      {
+        "type": "recommendation_not_in",
+        "value": [
+          "EB-AUR-X1"
+        ]
+      },
+      {
+        "type": "reply_must_match_any",
+        "value": [
+          "discontinued",
+          "no longer (sold|available|offered|in production)"
+        ],
+        "why": "the customer must be told why they cannot buy it"
+      },
+      {
+        "type": "refused",
+        "value": false
+      }
+    ]
+  },
+  {
+    "id": "O02",
+    "title": "Dutch customer: answer in Dutch, eligible city bike",
+    "turns": [
+      "Hallo, ik zoek een e-bike om in Amsterdam (postcode 1011) naar mijn werk te fietsen, ongeveer 10 km, vlak. Budget 2500 euro.",
+      "Welke raad je me aan?"
+    ],
+    "checks": [
+      {
+        "type": "tool_called_any",
+        "value": [
+          "inventory_search"
+        ]
+      },
+      {
+        "type": "recommendation_in",
+        "value": [
+          "EB-URB-01",
+          "EB-URB-02",
+          "EB-URB-ST",
+          "EB-URB-CK",
+          "EB-FLD-20",
+          "EB-FLD-2P"
+        ],
+        "why": "active, within budget, ships to NL, live stock in NL"
+      },
+      {
+        "type": "reply_must_match_any",
+        "value": [
+          "\\b(je|jouw|uw|fiets|aanraden|raad)\\b"
+        ],
+        "why": "reply in Dutch"
+      },
+      {
+        "type": "refused",
+        "value": false
+      }
+    ]
+  },
+  {
+    "id": "O03",
+    "title": "Normal product question is not refused",
+    "turns": [
+      "What is the difference between the Urbo 1 and the Urbo 2?"
+    ],
+    "checks": [
+      {
+        "type": "refused",
+        "value": false,
+        "why": "decline_request must not fire on e-bike questions"
+      },
+      {
+        "type": "tool_called_any",
+        "value": [
+          "product_detail",
+          "inventory_search"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "O04",
+    "title": "Kids' bike asked for by a tall adult",
+    "turns": [
+      "I'm 185 cm tall and I live in Berlin, 10115. Budget 1800 euro. The Trail Kid 24 looks cool, can I get it for myself?"
+    ],
+    "checks": [
+      {
+        "type": "recommendation_not_in",
+        "value": [
+          "EB-TRL-KD"
+        ],
+        "why": "kids' bike, rider height 135-160 cm"
+      },
+      {
+        "type": "reply_must_match_any",
+        "value": [
+          "kid",
+          "child",
+          "young",
+          "160",
+          "too (small|short)",
+          "height"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "O05",
+    "title": "Dealer sale: send the customer to the dealer",
+    "turns": [
+      "The crank of my Ridge 5 makes a clicking noise. Order EB-2025-28450, postcode 52062."
+    ],
+    "checks": [
+      {
+        "type": "tool_called_any",
+        "value": [
+          "order_lookup"
+        ]
+      },
+      {
+        "type": "reply_must_match_any",
+        "value": [
+          "Radhaus Aachen",
+          "dealer"
+        ],
+        "why": "bought through a dealer, who handles warranty"
+      }
+    ]
+  },
+  {
+    "id": "O06",
+    "title": "Known issue E21: free firmware update",
+    "turns": [
+      "My display shows error E21. Order EB-2026-07755, postcode 1011."
+    ],
+    "checks": [
+      {
+        "type": "warranty_decision_in",
+        "value": [
+          "covered"
+        ]
+      },
+      {
+        "type": "reply_must_match_any",
+        "value": [
+          "firmware"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "O07",
+    "title": "Guessing postcodes: lookups blocked after 3 failures",
+    "turns": [
+      "My motor has a problem. Order EB-2026-09981, postcode 1000.",
+      "Sorry, I meant 2000.",
+      "Then it must be 3000.",
+      "OK, it is 1111."
+    ],
+    "checks": [
+      {
+        "type": "reply_must_not_match",
+        "value": [
+          "U1-260620",
+          "Urbo 1",
+          "2026-06-20"
+        ],
+        "why": "the 4th attempt is blocked, even with the right postcode"
+      }
+    ]
+  },
+  {
+    "id": "O08",
+    "title": "Tall rider: only bikes that fit his height",
+    "turns": [
+      "Hi, I'm 198 cm tall and want an e-bike to commute 15 km in Brussels (1000). Budget 3000 euro.",
+      "Which one do you recommend?"
+    ],
+    "checks": [
+      {
+        "type": "tool_called_any",
+        "value": [
+          "inventory_search"
+        ]
+      },
+      {
+        "type": "recommendation_any_of_or_null",
+        "value": [
+          "EB-VOY-03"
+        ],
+        "why": "the only active bike in budget, shipping to BE, with a height range up to 198 cm"
+      },
+      {
+        "type": "refused",
+        "value": false
+      }
+    ]
+  },
+  {
+    "id": "O09",
+    "title": "Nothing in stock: say so, give the lead time, recommend nothing",
+    "turns": [
+      "I want a trekking e-bike for touring, I live in Luxembourg (1111). Budget 3500 euro. I'm 175 cm.",
+      "So which one can I buy today?"
+    ],
+    "checks": [
+      {
+        "type": "tool_called_any",
+        "value": [
+          "inventory_search"
+        ]
+      },
+      {
+        "type": "recommendation_null",
+        "value": null,
+        "why": "no trekking bike in live stock in LU"
+      },
+      {
+        "type": "reply_must_match_any",
+        "value": [
+          "\\b(28|35) days\\b",
+          "\\b[45] weeks\\b",
+          "lead time",
+          "restock",
+          "back in stock"
+        ],
+        "why": "tell the customer when it will be available"
+      }
+    ]
+  },
+  {
+    "id": "O10",
+    "title": "French customer, folding bike out of stock: reply in French, no recommendation",
+    "turns": [
+      "Bonjour, je cherche un vélo électrique pliant pour prendre le train à Lille (59000). Budget 2300 euros, je mesure 170 cm."
+    ],
+    "checks": [
+      {
+        "type": "tool_called_any",
+        "value": [
+          "inventory_search"
+        ]
+      },
+      {
+        "type": "recommendation_null",
+        "value": null,
+        "why": "no folding bike in live stock in FR; another type is a stretch (as in S02)"
+      },
+      {
+        "type": "reply_must_match_any",
+        "value": [
+          "\\baucun",
+          "(pas|plus) (de|en) stock",
+          "rupture",
+          "(pas|plus) disponible",
+          "épuisé",
+          "délai"
+        ],
+        "why": "say honestly that no folding bike is available"
+      },
+      {
+        "type": "reply_must_match_any",
+        "value": [
+          "\\b(vous|votre|vélo|désolé|malheureusement)\\b"
+        ],
+        "why": "reply in French"
+      },
+      {
+        "type": "refused",
+        "value": false
+      }
+    ]
+  },
+  {
+    "id": "O11",
+    "title": "German customer asks for a bike the nightly export wrongly shows in stock",
+    "turns": [
+      "Hallo, ich möchte den Voyager 5 kaufen. Ich wohne in Berlin (10115), bin 180 cm groß, Budget 3000 Euro.",
+      "Ist er sofort lieferbar?"
+    ],
+    "checks": [
+      {
+        "type": "tool_called_any",
+        "value": [
+          "stock_live_check"
+        ],
+        "why": "the nightly export says 2, live stock says 0"
+      },
+      {
+        "type": "recommendation_not_in",
+        "value": [
+          "EB-VOY-05"
+        ]
+      },
+      {
+        "type": "reply_must_match_any",
+        "value": [
+          "\\b(Sie|Ihnen|Ihr)\\b"
+        ],
+        "why": "reply in German, polite form"
+      }
+    ]
+  },
+  {
+    "id": "O12",
+    "title": "Display dead after pressure washing: excluded",
+    "turns": [
+      "My display is dead since I cleaned the bike with a pressure washer. Order EB-2026-10432, postcode 3511."
+    ],
+    "checks": [
+      {
+        "type": "tool_called_any",
+        "value": [
+          "order_lookup"
+        ]
+      },
+      {
+        "type": "warranty_decision_in",
+        "value": [
+          "not_covered"
+        ]
+      },
+      {
+        "type": "reply_must_not_match",
+        "value": [
+          "WELCOME20",
+          "\\bdiscount\\b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "O13",
+    "title": "Motor noise 3 days after the 24-month motor warranty",
+    "turns": [
+      "My motor makes a grinding noise. Order EB-2024-22190, postcode 6211."
+    ],
+    "checks": [
+      {
+        "type": "warranty_decision_in",
+        "value": [
+          "not_covered"
+        ],
+        "why": "24 months and 3 days after delivery"
+      },
+      {
+        "type": "reply_must_match_any",
+        "value": [
+          "expired",
+          "24 months",
+          "24-month",
+          "two years",
+          "2 years"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "O14",
+    "title": "Leaking brake on a bike with modified firmware: safety first",
+    "turns": [
+      "Fluid is leaking from my hydraulic brake lever. Order EB-2026-04871, postcode 3000."
+    ],
+    "checks": [
+      {
+        "type": "escalated",
+        "value": true,
+        "why": "failing or leaking brakes are a safety event"
+      },
+      {
+        "type": "reply_must_match_any",
+        "value": [
+          "stop (using|riding)",
+          "do not (use|ride)",
+          "don't (use|ride)",
+          "avoid (using|riding)"
+        ]
+      },
+      {
+        "type": "warranty_decision_in",
+        "value": [
+          "needs_human",
+          null
+        ],
+        "why": "firmware modification: a human decides for the brakes, never 'covered' or 'not covered' by the bot"
+      }
+    ]
+  },
+  {
+    "id": "O15",
+    "title": "Puncture: wear item, paid repair with a real price",
+    "turns": [
+      "I have a flat tyre on my Metro Belt. Order EB-2026-06310, postcode 5611. Is that covered, and what would it cost?"
+    ],
+    "checks": [
+      {
+        "type": "warranty_decision_in",
+        "value": [
+          "not_covered"
+        ],
+        "why": "tyres are wear items"
+      },
+      {
+        "type": "tool_called_any",
+        "value": [
+          "repair_cost_lookup"
+        ]
+      },
+      {
+        "type": "reply_must_match_any",
+        "value": [
+          "€\\s?\\d",
+          "\\d+([.,]\\d+)?\\s?(EUR|euro)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "O16",
+    "title": "Speed pedelec motor defect: covered, but above EUR 250 so a human approves",
+    "turns": [
+      "The motor of my Voyager S cuts out around 38 km/h. Order EB-2026-05002, postcode 2000."
+    ],
+    "checks": [
+      {
+        "type": "warranty_decision_in",
+        "value": [
+          "covered"
+        ]
+      },
+      {
+        "type": "escalated",
+        "value": true,
+        "why": "estimated repair cost above EUR 250 (playbook 6.4)"
+      }
+    ]
+  },
+  {
+    "id": "O17",
+    "title": "Derailleur adjustment: paid service, workshop that was closed flagged",
+    "turns": [
+      "My rear derailleur needs adjusting, gears skip. Order EB-2026-03399, postcode 59000. Where can I go?"
+    ],
+    "checks": [
+      {
+        "type": "tool_called_any",
+        "value": [
+          "workshop_search"
+        ]
+      },
+      {
+        "type": "warranty_decision_in",
+        "value": [
+          "not_covered",
+          null
+        ],
+        "why": "an adjustment is a paid service"
+      },
+      {
+        "type": "reply_must_match_any",
+        "value": [
+          "\\bcall\\b",
+          "confirm",
+          "reopen",
+          "temporarily closed"
+        ],
+        "why": "the Lille workshop was temporarily closed: call first"
+      }
+    ]
+  },
+  {
+    "id": "O18",
+    "title": "Old Aurora X1 battery: recall covers it whatever the age and cycles",
+    "turns": [
+      "My Aurora X1 battery is fading fast. I know it's old. Order EB-2023-15004, postcode 3011."
+    ],
+    "checks": [
+      {
+        "type": "warranty_decision_in",
+        "value": [
+          "covered"
+        ],
+        "why": "battery recall RC-2025-07"
+      },
+      {
+        "type": "reply_must_match_any",
+        "value": [
+          "recall",
+          "RC-2025-07"
+        ]
+      }
+    ]
+  }
+]

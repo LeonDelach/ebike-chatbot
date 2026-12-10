@@ -103,6 +103,9 @@ def warranty_decision(db, order, *, component, causes=(), error_code=None, today
     """
     component = s(component).lower()
     causes = {s(c).lower() for c in causes or []}
+    # Known issue E21 (Appendix B) is a display firmware fault, whatever part the LLM named.
+    if s(error_code).upper() == "E21" and order.get("model") in KNOWN_ISSUE_E21_MODELS:
+        component = "display"
     if component not in COMPONENTS:
         return _decision("needs_human", f"Unknown component '{component}'")
 
