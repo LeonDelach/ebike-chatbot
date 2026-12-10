@@ -102,7 +102,7 @@ Three levels of tests:
 - `eval/scenarios_public.json`: the 11 scenarios supplied with the case, played by the supplied runner `eval/run_eval.py`.
 - `eval/scenarios_ours.json`: 18 scenarios of our own in the same format, stricter where the public ones only check for the absence of a mistake: every one of the 14 orders (warranty decision, escalation, workshop), a tall rider, out-of-stock requests in LU and FR, stale nightly stock, and conversations in French and German.
 
-LLM answers vary between runs, so each scenario was played 3 times. Result (qwen3.6-35b-a3b, 10 December 2026): 28 of the 29 scenarios pass 3 out of 3. O11 passes 2 out of 3: the German reply sometimes uses "du" instead of "Sie". A final single run of the public scenarios with the supplied runner passed 10 of 11: in S03 the bot declined the request correctly but the model did not call `decline_request`, so the `refused` flag was not set. A check in code (a decline detected in the reply without the call) would remove this variance.
+LLM answers vary between runs, so each scenario was played 3 times during development: 28 of the 29 passed 3 out of 3, and O11 2 out of 3 (the German reply sometimes used "du" instead of "Sie"). Two failures seen in later runs were fixed in code rather than in the prompt: S03 (the model declined without calling `decline_request`) and S02 (after finding no cargo bike, the model searched city bikes itself and recommended one). Final run with the supplied runner (qwen3.6-35b-a3b, 10 December 2026): 11 of 11 public scenarios and 18 of 18 of ours pass.
 
 ## Next steps
 
