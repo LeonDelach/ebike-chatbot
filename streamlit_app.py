@@ -21,7 +21,10 @@ import llm_bot  # noqa: E402
 
 st.set_page_config(page_title="E-bike assistant")
 st.title("E-bike assistant")
-st.caption("Ask me for help choosing an e-bike.")
+st.caption("I can help you choose an e-bike, or with a problem on the bike you bought.")
+
+QUICK_STARTS = {"I want to buy an e-bike": "Hi, I would like a new e-bike.",
+                "I have a problem with my e-bike": "Hi, I have a problem with my e-bike."}
 
 # One bot session per browser tab.
 if "session_id" not in st.session_state:
@@ -36,7 +39,18 @@ if st.button("New conversation"):
 for role, text in st.session_state.history:
     st.chat_message(role).write(text)
 
-if message := st.chat_input("Type your message"):
+# Optional quick-start buttons: they only send a first message, the bot
+# still works out the stage itself (as in the test interface).
+message = None
+quick_start = st.empty()
+if not st.session_state.history:
+    with quick_start.container():
+        for col, (label, text) in zip(st.columns(len(QUICK_STARTS)), QUICK_STARTS.items()):
+            if col.button(label, use_container_width=True):
+                message = text
+
+if message := st.chat_input("Type your message") or message:
+    quick_start.empty()
     st.chat_message("user").write(message)
     with st.spinner("Thinking..."):
         try:
